@@ -1,4 +1,4 @@
-# TokenVision 👁️⚡
+# TokenVision 
 
 **TokenVision** is a high-performance CLI tool designed to optimize images for Google Gemini and other Vision LLMs. It automatically resizes images and converts them to WebP to minimize token consumption while preserving high visual fidelity.
 
@@ -20,10 +20,10 @@ When sending images to Gemini, larger resolutions and complex formats consume si
 *Results based on sample images processed with TokenVision.*
 
 ## Features
-- 🚀 **Fast**: Written in Go for maximum performance.
-- 📉 **Token Efficient**: Drastically reduces your Gemini/Vision API costs.
-- 📁 **Recursive**: Scans all subdirectories for images.
-- 🛠️ **Cross-Platform**: Available for Windows, Linux, and macOS.
+-  **Fast**: Written in Go for maximum performance.
+-  **Token Efficient**: Drastically reduces your Gemini/Vision API costs.
+-  **Recursive**: Scans all subdirectories for images.
+-  **Cross-Platform**: Available for Windows, Linux, and macOS.
 
 ## Installation
 Download the latest binary for your system from the [Releases](https://github.com/tugtagfatih/TokenVision/releases) page.
