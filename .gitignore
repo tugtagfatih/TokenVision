@@ -1,0 +1,30 @@
+# Binaries
+bin/
+tokenvision*
+TokenVision*
+*.exe
+*-linux
+*-macos
+
+# Images (Strictly excluding all photo directories)
+cafe/
+insanlar/
+iş/
+music/
+objects/
+okul/
+pets/
+sporx2/
+street/
+travel/
+phototool/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tiff
+
+# OS files
+.DS_Store
+Thumbs.db
